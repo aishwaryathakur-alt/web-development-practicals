@@ -1,0 +1,64 @@
+body {
+    background-color: lightgray;
+    font-family: Arial;
+    margin: 10px;
+}
+
+.header {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.nav {
+    margin-top: 10px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    padding: 5px;
+    font-family: "Courier New";
+}
+
+.nav a:hover {
+    background-color: blue;
+}
+
+.welcome {
+    background-color: white;
+    margin: 15px;
+    padding: 15px;
+    border: 1px solid gray;
+}
+
+.welcome h2 {
+    font-family: "Times New Roman";
+    color: darkblue;
+}
+
+.courses {
+    margin: 15px;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid blue;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.box h3 {
+    font-family: Arial;
+    color: blue;
+    margin-top: 0;
+}
+
+.footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

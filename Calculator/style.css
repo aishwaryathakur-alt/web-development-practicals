@@ -1,0 +1,43 @@
+body {
+    background-color: lavender;
+    font-family: "Courier New";
+    margin: 60px;
+}
+
+.box {
+    background-color: ivory;
+    border: 3px dashed teal;
+    border-radius: 12px;
+    padding: 24px;
+    width: 280px;
+}
+
+input {
+    width: 94%;
+    padding: 8px;
+    border: 2px solid teal;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    background-color: teal;
+    color: ivory;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 15px;
+    margin: 10px 5px 0 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkcyan;
+}
+
+#ans {
+    color: maroon;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 18px;
+}
